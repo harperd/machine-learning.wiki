@@ -6,11 +6,7 @@ When given labeled data (target) we need identify the mathematical service that 
 
 ## Regression
 
-When the target is not labeled but a range of possible values.
-
-# The Math
-
-When representing these data sets, X often denotes the features of the data set and Y denotes the target. This is then represented as:
+We use regression when the target is not labeled but a range of possible values. When representing these data sets, X often denotes the features of the data set and Y denotes the target. This is then represented as:
 > y = f(x)
 
 Here, *f()* is a trained data set and machine learning algorithm that takes certain features *x* and predicts *y* values. However, in machine learning *f()* is known as the *hypothesis* or *h()* which has stuck from the earlier days of machine learning.
