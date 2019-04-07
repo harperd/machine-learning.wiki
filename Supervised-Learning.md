@@ -16,7 +16,11 @@ The machine learning algorithm *h()* can be based on a *linear* or more complica
 
 ### Univariate Linear Regression
 
-This is the simplest form of Supervised machine learning and is denoted by the below function where theta *θ* is a weight associated with feature *x*.
+This is the simplest form of Supervised machine learning and is denoted simply the linear equation in slope -intercept form where *b* is the y-intercept and *m* is the slope of the line.
+> y = mx + b
+
+In machine learning we represent the equation as shown below where theta *θ* is a weight associated with feature *x*.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/univariate_linear_regression.jpg)
 
+This basically says the *hypothesis* when given a feature value of *x* yields a prediction *y*.
