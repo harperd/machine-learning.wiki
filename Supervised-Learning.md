@@ -8,7 +8,7 @@ When given labeled data (target) we need identify the mathematical service that 
 
 When the target is not labeled but a range of possible values.
 
-## The Math
+# The Math
 
 When representing these data sets, X often denotes the features of the data set and Y denotes the target. This is then represented as:
 > y = f(x)
