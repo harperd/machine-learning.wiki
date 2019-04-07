@@ -14,7 +14,7 @@ Here, *f()* is a trained data set and machine learning algorithm that takes cert
 
 The machine learning algorithm *h()* can be based on a *linear* or more complicated *non-linear* types of algorithms. If we only have a single feature *x* then we call the algorithm *Univariate*, meaning, *one variable* and *Multivariate* refers to an algorithm that accepts multiple *x* values or features.
 
-## Univariate Linear Regression
+### Univariate Linear Regression
 
 This is the simplest form of Supervised machine learning and is denoted by the below function where theta *θ* is a weight associated with feature *x*.
 
