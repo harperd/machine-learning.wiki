@@ -12,7 +12,7 @@ We use regression when the target is not labeled but a range of possible values.
 Here, *f()* is a trained data set and machine learning algorithm that takes certain features *x* and predicts *y* values. However, in machine learning *f()* is known as the *hypothesis* or *h()* which has stuck from the earlier days of machine learning.
 > y = h(x)
 
-The machine learning algorithm *h()* can be based on a *linear* or more complicated *non-linear* types of algorithms. If we only have a single feature *x* then we call the algorithm *Univariate*, meaning, *one variable* and *Multivariate* refers to an algorithm that accepts multiple *x* values or features.
+The machine learning algorithm *h()* can be based on a *linear* or more complicated *non-linear* types of algorithms. If we only have a single feature *x* then we call the algorithm *Univariate*, meaning, one variable and *Multivariate* refers to an algorithm that accepts multiple *x* values or features.
 
 ### Univariate Linear Regression
 
