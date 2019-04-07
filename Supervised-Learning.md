@@ -22,5 +22,5 @@ The machine learning algorithm *h()* can be based on a *linear* or more complica
 
 This is the simplest form of Supervised machine learning and is denoted by the below function where theta *θ* is a weight associated with feature *x*.
 
-!()[https://github.com/harperd/machine-learning/master/images/univariate_linear_regression.jpg]
+![](https://github.com/harperd/machine-learning/blob/master/images/univariate_linear_regression.jpg)
 
