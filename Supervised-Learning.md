@@ -24,3 +24,8 @@ In machine learning we represent the equation as shown below where theta *θ* is
 ![](https://github.com/harperd/machine-learning/blob/master/images/univariate_linear_regression.jpg)
 
 This basically says the *hypothesis* when given a feature value of *x* yields a prediction *y*.
+
+#### Choosing a Theta
+
+When working with supervised learning we have a *training set* of data that is used to train our model.
+We want to our model to predict values for *h(x)* that are close to *y* (or targets) for our training examples (*x*, *y*).
