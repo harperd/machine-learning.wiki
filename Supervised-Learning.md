@@ -32,6 +32,6 @@ This basically says the *hypothesis* when given a feature value of *x* yields a 
 
 #### Choosing a Theta
 
-In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for *h(x)* that are close to *y* (or targets) for our training examples (*x*, *y*). In other words, give the *y* values in your training set, what is the closest we can get using our machine learning linear regression algorithm *h(x)*?
+In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for *h(x)* that are close to *y* (targets) for our training examples (*x*, *y*). In other words, given  the *y* values in your training set, what is the closest we can get using our machine learning linear regression algorithm *h(x)*?
 
 This can be found using the *Sum of Squared Errors* or *SSE*.
