@@ -32,7 +32,7 @@ This basically says the *hypothesis* when given a feature value of *x* yields a 
 
 #### Choosing a Theta
 
-In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for our function *h(x)* that are close to *y* (targets) for our training examples (*x*, *y*). In other words, given the *y* values in your training set (our known good answers), what is the closest *y* values we can predict using our machine learning linear regression algorithm *h(x)*? We want the *h(x)* where the difference in both sets of *y* values are minimized. Given the equation in the previous section, we want to minimize the values of *θ0* and *θ1*.
+In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for our function *h(x)* that are close to *y* (targets) for our training examples (*x*, *y*). In other words, given the *y* values in your training set (our known good answers), what is the closest *y* values we can predict using our machine learning linear regression algorithm *h(x)*? We want the *h(x)* where the difference in both sets of *y* values are minimized. Given the *hypothesis* equation *h(x)* from the previous section we want to minimize the values of *θ0* and *θ1*.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function.jpg)
 
