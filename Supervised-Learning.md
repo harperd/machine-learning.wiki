@@ -39,3 +39,5 @@ We measure this by using the *Cost function* *J(θ0, θ1)*. This is also called 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function.jpg)
 
 > **NOTE** Multiplying the result by 1/2 is purely for aesthetics. See: https://datascience.stackexchange.com/questions/10188/why-do-cost-functions-use-the-square-error
+
+> **NOTE:** You will notice the *Sum of Squared Errors* used in many other equations used to measure cost or optimization. This is the part of the equation that measures the difference between your predicted *y* and the *y* of your training set. Squaring the value just makes it easier to working with.
