@@ -16,7 +16,7 @@ The machine learning algorithm *h()* can be based on a *linear* or more complica
 
 ### Univariate Linear Regression
 
-This is the simplest form of Supervised machine learning and basically just chooses the best *line* that divides our data. 
+This is the simplest form of Supervised machine learning when we have a single *feature* which basically just chooses the best *line* that divides our data. 
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/linear-regression.png)
 
