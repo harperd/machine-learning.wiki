@@ -24,7 +24,7 @@ Linear regression just finding *y* using slope-intercept form where *b* is the y
 
 > y = mx + b
 
-In machine learning we represent the equation as shown below where theta *θ* is a weight associated with feature *x*.
+In machine learning, this is called our *hypothesis* function where we represent the equation as shown below where theta *θ* is a weight associated with feature *x*.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/univariate_linear_regression.jpg)
 
@@ -33,5 +33,7 @@ This basically says the *hypothesis* when given a feature value of *x* yields a 
 #### Choosing a Theta
 
 In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for our function *h(x)* that are close to *y* (targets) for our training examples (*x*, *y*). In other words, given  the *y* values in your training set, what is the closest we can get using our machine learning linear regression algorithm *h(x)*? Given the equation in the previous section, we want to minimize the values of *θ0* and *θ1*.
+
+![](https://github.com/harperd/machine-learning/blob/master/images/cost-function.jpg)
 
 This can be found using the *Sum of Squared Errors* or *SSE*.
