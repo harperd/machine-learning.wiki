@@ -24,13 +24,13 @@ Linear regression just finding *y* using slope-intercept form where *b* is the y
 
 > y = mx + b
 
-In machine learning, this is called our *hypothesis* function where we represent the equation as shown below where theta *θ* is a weight associated with feature *x*.
+In machine learning, this is called our *hypothesis* function where we represent the equation as shown below where theta (*θ*) is a weight associated with feature *x*.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/univariate_linear_regression.jpg)
 
 #### Cost Function: Choosing a Theta
 
-In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for our function *h(x)* that are close to *y* (targets) from our training examples. In other words, given the *y* values in your training set (our known good answers), what is the closest *y* values we can predict using our machine learning linear regression algorithm *h(x)*? We want the *h(x)* where the difference in both sets of *y* values are minimized. 
+In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for our function *h(x)* that are close to *y* (targets) from our training examples. In other words, given the *y* values in your training set (our known good answers), what is the closest *y* values we can predict using our machine learning linear regression algorithm *h(x)*? We want a good *fit* of the model where the difference between *h(x)* and our training set, *y* values, are minimized. 
 
 We measure this by using the *Cost function* *J(θ0, θ1)*. This is also called the *Squared Error Function* which is the most commonly used for linear regression problems. Here, we want to get the results of our cost function *J()* as close to zero as possible.
 
