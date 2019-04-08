@@ -32,4 +32,4 @@ This basically says the *hypothesis* when given a feature value of *x* yields a 
 
 #### Choosing a Theta
 
-In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for *h(x)* that are close to *y* (or targets) for our training examples (*x*, *y*).
+In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for *h(x)* that are close to *y* (or targets) for our training examples (*x*, *y*). This can be found using the *Sum of Squared Errors* or *SSE*.
