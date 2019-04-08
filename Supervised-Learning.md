@@ -16,7 +16,12 @@ The machine learning algorithm *h()* can be based on a *linear* or more complica
 
 ### Univariate Linear Regression
 
-This is the simplest form of Supervised machine learning and is denoted simply the linear equation in slope -intercept form where *b* is the y-intercept and *m* is the slope of the line.
+This is the simplest form of Supervised machine learning and basically just chooses the best *line* that divides our data. 
+
+![](https://github.com/harperd/machine-learning/blob/master/images/linear-regression.jpg)
+
+Linear regression is denoted simply the linear equation in slope-intercept form where *b* is the y-intercept and *m* is the slope of the line.
+
 > y = mx + b
 
 In machine learning we represent the equation as shown below where theta *θ* is a weight associated with feature *x*.
