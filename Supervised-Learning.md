@@ -18,9 +18,9 @@ The machine learning algorithm *h()* can be based on a *linear* or more complica
 
 This is the simplest form of Supervised machine learning and basically just chooses the best *line* that divides our data. 
 
-![](https://github.com/harperd/machine-learning/blob/master/images/linear-regression.jpg)
+![](https://github.com/harperd/machine-learning/blob/master/images/linear-regression.png)
 
-Linear regression is denoted simply the linear equation in slope-intercept form where *b* is the y-intercept and *m* is the slope of the line.
+Linear regression just finding *y* using slope-intercept form where *b* is the y-intercept and *m* is the slope of the line.
 
 > y = mx + b
 
