@@ -28,8 +28,6 @@ In machine learning, this is called our *hypothesis* function where we represent
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/univariate_linear_regression.jpg)
 
-This basically says the *hypothesis* when given a feature value of *x* yields a prediction *y*.
-
 #### Cost Function: Choosing a Theta
 
 In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for our function *h(x)* that are close to *y* (targets) for our training examples (*x*, *y*). In other words, given the *y* values in your training set (our known good answers), what is the closest *y* values we can predict using our machine learning linear regression algorithm *h(x)*? We want the *h(x)* where the difference in both sets of *y* values are minimized. 
