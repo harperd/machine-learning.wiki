@@ -38,3 +38,4 @@ We measure this by using the *Cost function* *J(θ0, θ1)*. This is also called 
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function.jpg)
 
+> **NOTE** Multiplying the result by 1/2 is purely for aesthetics. See: https://datascience.stackexchange.com/questions/10188/why-do-cost-functions-use-the-square-error
