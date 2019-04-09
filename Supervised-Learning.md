@@ -43,3 +43,7 @@ We measure this by using the *Cost function* *J(θ0, θ1)* where *θ0* is a poin
 When trying a range of values for *θ0* and *θ1* you will get a 3-D plot similar to the below. Again, *θ0* is a point on the *x* axis and *θ1* is a point on the *y* axis.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function-plot.jpg)
+
+And more easily understood by using a *Contour Plot* where the minimal value for *J(θ0, θ1)* would lie somewhere near the center.
+
+![](https://github.com/harperd/machine-learning/blob/master/images/cost-function-contour-plot.jpg)
