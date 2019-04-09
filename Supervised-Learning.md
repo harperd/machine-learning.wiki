@@ -32,7 +32,7 @@ In machine learning, this is called our *hypothesis* function where we represent
 
 In supervised learning we have a *training set* of data that is used to train our model. Our goal is to train our model to predict values for our function *h(x)* that are close to *y* (targets) from our training examples. In other words, given the *y* values in your training set (our known good answers), what is the closest *y* values we can predict using our machine learning linear regression algorithm *h(x)*? We want a good *fit* of the model where the difference between *h(x)* and our training set, *y* values, are minimized. 
 
-We measure this by using the *Cost function* *J(θ0, θ1)* where *θ0* is a point on the *x* axis and *θ1* is a point on the *y* axis. This is also called the *Squared Error Function* which is the most commonly used for linear regression problems. Here, we want to get the results of our cost function *J()* as close to zero as possible.
+We measure this by using the *Cost function* *J(θ0, θ1)* where *θ0* is a point on the *x* axis and *θ1* is a point on the *y* axis and the result of *J(θ0, θ1)* is *z*. This is also called the *Squared Error Function* which is the most commonly used for linear regression problems. Here, we want to get the results of our cost function *J()* as close to zero as possible.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function.jpg)
 
@@ -40,7 +40,7 @@ We measure this by using the *Cost function* *J(θ0, θ1)* where *θ0* is a poin
 
 > **NOTE:** You will notice the *Sum of Squared Errors* used in many other equations used to measure cost or optimization. This is the part of the equation that measures the difference between your predicted *y* and the *y* of your training set as denoted by (y1 - y2)^2. Squaring the value just makes it easier to work with.
 
-When trying a range of values for *θ0* and *θ1* you will get a 3-D plot similar to the below where the optimal theta values are at the bottom of the bow. Again, *θ0* is a point on the *x* axis and *θ1* is a point on the *y* axis.
+When trying a range of values for *θ0* and *θ1* you will get a 3-D plot similar to the below where the optimal theta values are at the bottom of the bow. Again, *θ0* is a point on the *x* axis and *θ1* is a point on the *y* axis and the result of *J(θ0, θ1)* is *z*.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function-plot.jpg)
 
