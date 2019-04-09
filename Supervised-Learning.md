@@ -40,6 +40,6 @@ We measure this by using the *Cost function* *J(θ0, θ1)*. This is also called 
 
 > **NOTE:** You will notice the *Sum of Squared Errors* used in many other equations used to measure cost or optimization. This is the part of the equation that measures the difference between your predicted *y* and the *y* of your training set as denoted by (y1 - y2)^2. Squaring the value just makes it easier to work with.
 
-When trying a range of values for *θ0* and *θ1* you will get a contour plot similar to the below.
+When trying a range of values for *θ0* and *θ1* you will get a 3-D plot similar to the below.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function-plot.jpg)
