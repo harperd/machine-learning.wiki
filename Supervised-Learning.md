@@ -44,6 +44,8 @@ When trying a range of values for *θ0* and *θ1* you will get a 3-D plot simila
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function-plot.jpg)
 
+> **See Also:** [mplot3d Toolkit](https://matplotlib.org/tutorials/toolkits/mplot3d.html)
+
 The cost function can be more easily understood by using a 2-D *Contour Plot* where the minimal theta values would lie somewhere near the center circle.
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function-contour-plot.jpg)
