@@ -48,5 +48,6 @@ The cost function can be more easily understood by using a 2-D *Contour Plot* wh
 
 ![](https://github.com/harperd/machine-learning/blob/master/images/cost-function-contour-plot.jpg)
 
-> **See Also:** ![Contour Plot with Matplotlib](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.contour.html)
-> **See Also:** ![Contour Plot demo with Matplotlib](https://matplotlib.org/gallery/images_contours_and_fields/contour_demo.html)
+> **See Also:** [Contour Plot with Matplotlib](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.contour.html)
+
+> **See Also:** [Contour Plot demo with Matplotlib](https://matplotlib.org/gallery/images_contours_and_fields/contour_demo.html)
