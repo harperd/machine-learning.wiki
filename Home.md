@@ -1,1 +1,1 @@
-Welcome to the machine-learning wiki!
+# Welcome to the Machine Learning wiki!
