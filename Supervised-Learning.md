@@ -26,7 +26,7 @@ Linear regression just finding *y* using slope-intercept form where *b* is the y
 
 In machine learning, this is called our *hypothesis* function where we represent the equation as shown below where theta (*θ*) is a weight associated with feature *x*.
 
-![](https://github.com/harperd/machine-learning/blob/master/images/univariate_linear_regression.jpg)
+![](https://github.com/harperd/machine-learning/blob/master/images/univariate-linear-regression-hypothesis.jpg)
 
 #### Cost Function: Choosing a Theta
 
