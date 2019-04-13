@@ -7,11 +7,10 @@ When given labeled data (target) we need identify the mathematical service that 
 ## Regression
 
 We use regression when the target is not labeled but a range of possible values. When representing these data sets, X often denotes the features of the data set and Y denotes the target. This is then represented as:
+
 > y = f(x)
 
 Here, *f()* is a trained data set and machine learning algorithm that takes certain features *x* and predicts *y* values. However, in machine learning *f()* is known as the *hypothesis* or *h()* which has stuck from the earlier days of machine learning.
-
-![](https://github.com/harperd/machine-learning/blob/master/images/slope-intercept-form.jpg)
 
 The machine learning algorithm *h()* can be based on a *linear* or more complicated *non-linear* types of algorithms. If we only have a single feature *x* then we call the algorithm *Univariate*, meaning, one variable and *Multivariate* refers to an algorithm that accepts multiple *x* values or features.
 
@@ -23,7 +22,7 @@ This is the simplest form of Supervised machine learning when we have a single *
 
 Linear regression just finding *y* using slope-intercept form where *b* is the y-intercept and *m* is the slope of the line.
 
-> y = mx + b
+![](https://github.com/harperd/machine-learning/blob/master/images/linear-regression-hypothesis.jpg)
 
 In machine learning, this is called our *hypothesis* function where we represent the equation as shown below where theta (*θ*) is a weight associated with feature *x*.
 
