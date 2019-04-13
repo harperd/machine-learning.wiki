@@ -38,7 +38,7 @@ We measure this by using the *Cost function* *J(θ0, θ1)* where *θ0* is a poin
 
 > **NOTE:** Multiplying the result by 1/2m is purely for aesthetics. See: https://datascience.stackexchange.com/questions/10188/why-do-cost-functions-use-the-square-error
 
-> **NOTE:** You will notice the *Sum of Squared Errors* used in many other equations used to measure cost or optimization. This is the part of the equation that measures the difference between your predicted *y* and the *y* of your training set as denoted by (y1 - y2)^2. Squaring the value just makes it easier to work with.
+> **NOTE:** You will notice the *Sum of Squared Errors* used in many other equations used to measure cost or optimization. This is the part of the equation that measures the difference between your predicted *y* and the *y* of your training set as denoted by (y<sub>1</sub> - y<sub>2</sub>)<index>2</index> Squaring the value just makes it easier to work with.
 
 When trying a range of values for *θ0* and *θ1* you will get a 3-D plot similar to the below where the optimal theta values are at the bottom of the bow. Again, *θ0* is a point on the *x* axis and *θ1* is a point on the *y* axis and the result of *J(θ0, θ1)* is *z*.
 
